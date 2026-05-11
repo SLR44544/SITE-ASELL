@@ -1,0 +1,1911 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="theme-color" content="#0D0B08" />
+<title>IIRHD — Institut International de Recherche & Développement Humain · Luxembourg</title>
+<meta name="description" content="Formations certifiantes en Coaching, PNL, Leadership, Ennéagramme, Hypnose et Développement Humain. Luxembourg · Certifié ISO 9001 · Accrédité ICF." />
+<meta name="keywords" content="IIRHD, Luxembourg, formation coaching, PNL, Ennéagramme, Master Human Capital Development, ICF, ISO 9001" />
+<meta property="og:title" content="IIRHD — Institut International de Recherche & Développement Humain" />
+<meta property="og:description" content="Devenez la meilleure version de votre potentiel. Formations certifiantes à Luxembourg." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://www.iirhd.com" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%230D0B08'/%3E%3Ctext x='50%25' y='54%25' font-family='Georgia,serif' font-size='38' fill='%23B0895A' text-anchor='middle' dominant-baseline='middle'%3EH%3C/text%3E%3C/svg%3E" />
+
+<style>
+/* ════════════════════════════════════════
+   1. TOKENS & RESET
+   ════════════════════════════════════════ */
+:root {
+  --ink: #0D0B08;
+  --cream: #F7F3EE;
+  --parch: #EDE7DC;
+  --gold: #B0895A;
+  --gold-lt: #C9A87A;
+  --gold-dim: rgba(176,137,90,.18);
+  --mid: #6B6560;
+  --dim: rgba(247,243,238,.62);
+  --line: rgba(176,137,90,.22);
+  --line-strong: rgba(176,137,90,.45);
+  --ease: cubic-bezier(.22,.61,.36,1);
+  --shell: 1280px;
+}
+
+*,*::before,*::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 300;
+  color: var(--ink);
+  background: var(--cream);
+  line-height: 1.55;
+  font-size: 16px;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+img, svg { display: block; max-width: 100%; }
+a { color: inherit; text-decoration: none; }
+button { font: inherit; border: none; background: none; cursor: pointer; color: inherit; }
+input, textarea { font: inherit; color: inherit; }
+
+::selection { background: var(--gold); color: var(--cream); }
+
+/* Typography */
+h1,h2,h3,h4 { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 300; letter-spacing: -0.01em; }
+h1 { font-size: clamp(2.6rem, 6vw, 5.4rem); line-height: 1.04; }
+h2 { font-size: clamp(2rem, 4vw, 3.4rem); line-height: 1.1; }
+h3 { font-size: 1.5rem; line-height: 1.2; }
+.shell { max-width: var(--shell); margin: 0 auto; padding: 0 32px; }
+.eyebrow {
+  font-family: 'Outfit', sans-serif;
+  font-size: 0.72rem;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: var(--mid);
+  font-weight: 400;
+}
+.eyebrow .dot { color: var(--gold); margin: 0 .6em; }
+.section-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 0.7rem;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: var(--gold);
+  font-weight: 400;
+  margin-bottom: 28px;
+}
+.section-tag::before {
+  content: ""; display: inline-block;
+  width: 32px; height: 1px; background: var(--gold); opacity: .6;
+}
+.gold { color: var(--gold); }
+.serif { font-family: 'Cormorant Garamond', Georgia, serif; }
+.italic { font-style: italic; font-weight: 300; }
+
+section { padding: 140px 0; position: relative; }
+@media (max-width: 768px) { section { padding: 88px 0; } }
+
+/* Reveal */
+.reveal { opacity: 0; transform: translateY(28px); transition: opacity .8s var(--ease), transform .8s var(--ease); }
+.reveal.visible { opacity: 1; transform: none; }
+.reveal-stagger > * { opacity: 0; transform: translateY(24px); transition: opacity .7s var(--ease), transform .7s var(--ease); }
+.reveal-stagger.visible > * { opacity: 1; transform: none; }
+.reveal-stagger.visible > *:nth-child(1) { transition-delay: 0s; }
+.reveal-stagger.visible > *:nth-child(2) { transition-delay: .08s; }
+.reveal-stagger.visible > *:nth-child(3) { transition-delay: .16s; }
+.reveal-stagger.visible > *:nth-child(4) { transition-delay: .24s; }
+.reveal-stagger.visible > *:nth-child(5) { transition-delay: .32s; }
+.reveal-stagger.visible > *:nth-child(6) { transition-delay: .4s; }
+.reveal-stagger.visible > *:nth-child(7) { transition-delay: .48s; }
+.reveal-stagger.visible > *:nth-child(8) { transition-delay: .56s; }
+.reveal-stagger.visible > *:nth-child(9) { transition-delay: .64s; }
+.reveal-stagger.visible > *:nth-child(10) { transition-delay: .72s; }
+.reveal-stagger.visible > *:nth-child(11) { transition-delay: .8s; }
+.reveal-stagger.visible > *:nth-child(12) { transition-delay: .88s; }
+
+/* ════════════════════════════════════════
+   2. CUSTOM CURSOR (desktop only)
+   ════════════════════════════════════════ */
+.cursor-dot, .cursor-ring { position: fixed; top: 0; left: 0; pointer-events: none; z-index: 9999; border-radius: 50%; transform: translate(-50%,-50%); }
+.cursor-dot { width: 10px; height: 10px; background: var(--gold); transition: transform .15s var(--ease), opacity .2s; }
+.cursor-ring { width: 36px; height: 36px; border: 1px solid var(--gold); transition: transform .25s var(--ease), opacity .2s, width .25s var(--ease), height .25s var(--ease); }
+.cursor-hover .cursor-dot { transform: translate(-50%,-50%) scale(2.5); opacity: .8; }
+.cursor-hover .cursor-ring { transform: translate(-50%,-50%) scale(1.5); opacity: .25; }
+@media (pointer: coarse) { .cursor-dot, .cursor-ring { display: none; } * { cursor: auto !important; } }
+@media (pointer: fine) { body { cursor: none; } a, button, input, textarea, label, [data-hover] { cursor: none; } }
+
+/* ════════════════════════════════════════
+   3. NAV
+   ════════════════════════════════════════ */
+.nav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+  background: rgba(247,243,238,.82);
+  backdrop-filter: saturate(140%) blur(14px);
+  -webkit-backdrop-filter: saturate(140%) blur(14px);
+  border-bottom: 1px solid var(--line);
+  transition: transform .35s var(--ease);
+}
+.nav.hide { transform: translateY(-100%); }
+.nav-inner {
+  max-width: var(--shell);
+  margin: 0 auto;
+  padding: 18px 32px;
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 24px;
+}
+.brand {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 1.7rem;
+  letter-spacing: 0.28em;
+  font-weight: 400;
+}
+.brand .h { color: var(--gold); }
+.nav-links { display: flex; align-items: center; gap: 38px; }
+.nav-links a, .nav-links .nav-trigger {
+  font-size: 0.84rem;
+  letter-spacing: 0.06em;
+  color: var(--ink);
+  position: relative;
+  padding: 6px 0;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.nav-links a::after, .nav-links .nav-trigger::after {
+  content: "";
+  position: absolute;
+  bottom: 0; left: 0;
+  width: 100%; height: 1px;
+  background: var(--gold);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform .35s var(--ease);
+}
+.nav-links a:hover::after, .nav-links .nav-trigger:hover::after, .nav-group:hover .nav-trigger::after { transform: scaleX(1); }
+.nav-group { position: relative; }
+.nav-trigger svg { width: 10px; height: 10px; transition: transform .3s var(--ease); }
+.nav-group:hover .nav-trigger svg { transform: rotate(180deg); }
+.nav-dropdown {
+  position: absolute;
+  top: calc(100% + 14px); left: -20px;
+  background: var(--cream);
+  border: 1px solid var(--line);
+  padding: 22px 28px;
+  min-width: 290px;
+  display: grid; gap: 10px;
+  opacity: 0; visibility: hidden;
+  transform: translateY(-8px);
+  transition: opacity .3s var(--ease), transform .3s var(--ease), visibility .3s;
+}
+.nav-group:hover .nav-dropdown, .nav-group:focus-within .nav-dropdown { opacity: 1; visibility: visible; transform: translateY(0); }
+.nav-dropdown a {
+  font-size: 0.82rem;
+  color: var(--ink);
+  padding: 4px 0;
+  border-bottom: 1px solid transparent;
+  transition: color .2s, border-color .2s;
+}
+.nav-dropdown a::after { display: none; }
+.nav-dropdown a:hover { color: var(--gold); border-bottom-color: var(--gold); }
+.nav-dropdown a small { display: block; font-size: 0.62rem; color: var(--mid); letter-spacing: 0.18em; text-transform: uppercase; margin-top: 2px; }
+
+.nav-tel {
+  font-size: 0.82rem;
+  color: var(--mid);
+  letter-spacing: 0.04em;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+.nav-tel svg { width: 12px; height: 12px; color: var(--gold); }
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 26px;
+  background: var(--ink);
+  color: var(--cream);
+  font-size: 0.78rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  font-weight: 400;
+  border: 1px solid var(--ink);
+  position: relative;
+  overflow: hidden;
+  transition: color .35s var(--ease), border-color .35s var(--ease);
+}
+.btn::before {
+  content: "";
+  position: absolute; inset: 0;
+  background: var(--gold);
+  transform: translateX(-101%);
+  transition: transform .45s var(--ease);
+  z-index: 0;
+}
+.btn:hover::before { transform: translateX(0); }
+.btn:hover { border-color: var(--gold); }
+.btn > * { position: relative; z-index: 1; }
+.btn-ghost {
+  background: transparent;
+  color: var(--ink);
+}
+.btn-ghost::before { background: var(--ink); }
+.btn-ghost:hover { color: var(--cream); }
+.btn-gold {
+  background: var(--gold);
+  border-color: var(--gold);
+  color: var(--ink);
+}
+.btn-gold::before { background: var(--gold-lt); }
+.btn-gold:hover { color: var(--ink); border-color: var(--gold-lt); }
+
+.btn-mini {
+  padding: 12px 22px;
+  font-size: 0.72rem;
+}
+
+.hamburger { display: none; width: 32px; height: 22px; flex-direction: column; justify-content: space-between; }
+.hamburger span { display: block; height: 1px; width: 100%; background: var(--ink); transition: transform .3s var(--ease), opacity .3s; }
+.hamburger.open span:nth-child(1) { transform: translateY(10px) rotate(45deg); }
+.hamburger.open span:nth-child(2) { opacity: 0; }
+.hamburger.open span:nth-child(3) { transform: translateY(-10px) rotate(-45deg); }
+
+.mobile-menu {
+  position: fixed;
+  top: 64px; left: 0; right: 0; bottom: 0;
+  background: var(--cream);
+  padding: 40px 32px;
+  display: none;
+  flex-direction: column;
+  gap: 4px;
+  overflow-y: auto;
+  z-index: 99;
+}
+.mobile-menu.open { display: flex; }
+.mobile-menu a {
+  display: block;
+  padding: 18px 0;
+  border-bottom: 1px solid var(--line);
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 1.7rem;
+  color: var(--ink);
+}
+.mobile-menu .mob-sublist { display: grid; gap: 6px; padding: 12px 0 18px 18px; border-bottom: 1px solid var(--line); }
+.mobile-menu .mob-sublist a { font-family: 'Outfit', sans-serif; font-size: 0.92rem; padding: 6px 0; border: none; color: var(--mid); }
+.mobile-menu .mob-tel { margin-top: 28px; font-size: 0.95rem; color: var(--gold); letter-spacing: 0.1em; }
+.mobile-menu .btn { margin-top: 24px; align-self: flex-start; }
+
+@media (max-width: 1023px) {
+  .nav-links, .nav-tel { display: none; }
+  .hamburger { display: flex; }
+}
+
+/* ════════════════════════════════════════
+   4. HERO
+   ════════════════════════════════════════ */
+.hero {
+  min-height: 100svh;
+  padding: 180px 0 100px;
+  background: var(--cream);
+  position: relative;
+  overflow: hidden;
+  display: flex; align-items: center;
+}
+.hero-grid {
+  position: absolute; inset: 0;
+  background-image:
+    linear-gradient(to right, rgba(176,137,90,.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(176,137,90,.045) 1px, transparent 1px);
+  background-size: 80px 80px;
+  -webkit-mask-image: radial-gradient(ellipse at 30% 50%, black 30%, transparent 80%);
+          mask-image: radial-gradient(ellipse at 30% 50%, black 30%, transparent 80%);
+  pointer-events: none;
+}
+.hero-orb {
+  position: absolute;
+  right: -10%; top: 30%;
+  width: 680px; height: 680px;
+  background: radial-gradient(circle, rgba(176,137,90,.32) 0%, rgba(176,137,90,.08) 35%, transparent 70%);
+  filter: blur(20px);
+  animation: breathe 9s ease-in-out infinite;
+  pointer-events: none;
+}
+@keyframes breathe {
+  0%,100% { transform: scale(1); opacity: .85; }
+  50%     { transform: scale(1.08); opacity: 1; }
+}
+.hero-content { position: relative; z-index: 2; max-width: 900px; }
+.hero h1 {
+  margin: 28px 0 32px;
+  max-width: 900px;
+}
+.hero h1 em { font-style: italic; color: var(--gold); font-weight: 300; }
+.hero p.lede {
+  font-size: clamp(1rem, 1.6vw, 1.25rem);
+  color: var(--mid);
+  max-width: 640px;
+  margin-bottom: 48px;
+  line-height: 1.65;
+}
+.hero-ctas { display: flex; gap: 28px; align-items: center; flex-wrap: wrap; }
+.link-arrow {
+  font-size: 0.82rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--ink);
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--ink);
+  transition: color .3s, border-color .3s, gap .3s var(--ease);
+}
+.link-arrow:hover { color: var(--gold); border-color: var(--gold); gap: 16px; }
+
+.scroll-indicator {
+  position: absolute;
+  bottom: 40px; left: 32px;
+  display: flex; flex-direction: column; align-items: center; gap: 14px;
+  font-size: 0.65rem;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: var(--mid);
+  writing-mode: vertical-rl;
+}
+.scroll-indicator::after {
+  content: ""; display: block;
+  width: 1px; height: 60px;
+  background: linear-gradient(to bottom, var(--gold), transparent);
+  animation: scrollLine 2.2s ease-in-out infinite;
+}
+@keyframes scrollLine { 0%,100% { transform: scaleY(.4); transform-origin: top; } 50% { transform: scaleY(1); transform-origin: top; } }
+@media (max-width: 768px) { .scroll-indicator { display: none; } }
+
+.hero-fade > * { opacity: 0; transform: translateY(30px); animation: fadeUp .9s var(--ease) forwards; }
+.hero-fade > *:nth-child(1) { animation-delay: .15s; }
+.hero-fade > *:nth-child(2) { animation-delay: .3s; }
+.hero-fade > *:nth-child(3) { animation-delay: .45s; }
+.hero-fade > *:nth-child(4) { animation-delay: .6s; }
+@keyframes fadeUp { to { opacity: 1; transform: none; } }
+
+/* ════════════════════════════════════════
+   5. PROOF
+   ════════════════════════════════════════ */
+.proof {
+  background: var(--ink);
+  color: var(--cream);
+  padding: 70px 0;
+}
+.proof-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  position: relative;
+}
+.proof-item {
+  padding: 22px 32px;
+  text-align: center;
+  border-right: 1px solid var(--line);
+}
+.proof-item:last-child { border-right: none; }
+.proof-num {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: clamp(2.6rem, 4.5vw, 3.6rem);
+  color: var(--gold);
+  font-weight: 300;
+  line-height: 1;
+  margin-bottom: 14px;
+  letter-spacing: -0.02em;
+}
+.proof-label {
+  font-size: 0.7rem;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--dim);
+  font-weight: 300;
+}
+@media (max-width: 768px) {
+  .proof-grid { grid-template-columns: 1fr 1fr; }
+  .proof-item { border-bottom: 1px solid var(--line); padding: 28px 12px; }
+  .proof-item:nth-child(2) { border-right: none; }
+  .proof-item:nth-child(3), .proof-item:nth-child(4) { border-bottom: none; }
+}
+
+/* ════════════════════════════════════════
+   6. ABOUT
+   ════════════════════════════════════════ */
+.about { background: var(--cream); }
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.05fr;
+  gap: 100px;
+  align-items: flex-start;
+}
+.about-text h2 { margin-bottom: 32px; max-width: 540px; }
+.about-text h2 em { font-style: italic; color: var(--gold); }
+.about-text p { color: var(--mid); margin-bottom: 22px; font-size: 1.02rem; line-height: 1.75; max-width: 520px; }
+.about-subtitle { font-family: 'Cormorant Garamond', Georgia, serif; font-style: italic; font-size: 1.3rem; color: var(--gold); margin-bottom: 28px !important; }
+
+.about-list { list-style: none; display: grid; gap: 22px; }
+.about-list li {
+  display: grid;
+  grid-template-columns: 56px 1fr;
+  align-items: baseline;
+  padding-bottom: 22px;
+  border-bottom: 1px solid var(--line);
+  gap: 22px;
+}
+.about-list li:last-child { border-bottom: none; }
+.about-list .num {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 1.8rem;
+  color: var(--gold);
+  font-weight: 300;
+  line-height: 1;
+}
+.about-list .txt {
+  font-size: 0.96rem;
+  color: var(--ink);
+  line-height: 1.55;
+}
+.about-list .txt strong { font-weight: 500; color: var(--ink); }
+.about-list .txt span { color: var(--mid); }
+@media (max-width: 1023px) {
+  .about-grid { grid-template-columns: 1fr; gap: 60px; }
+}
+
+/* ════════════════════════════════════════
+   7. MASTER
+   ════════════════════════════════════════ */
+.master { background: var(--cream); padding-top: 80px; }
+.master-card {
+  background: var(--ink);
+  color: var(--cream);
+  padding: 88px 80px;
+  position: relative;
+  overflow: hidden;
+  border: 1px solid var(--gold-dim);
+}
+.master-card::before {
+  content: ""; position: absolute; inset: 0;
+  background-image:
+    linear-gradient(to right, rgba(176,137,90,.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(176,137,90,.05) 1px, transparent 1px);
+  background-size: 60px 60px;
+  pointer-events: none;
+}
+.master-orb {
+  position: absolute;
+  right: -10%; top: -30%;
+  width: 580px; height: 580px;
+  background: radial-gradient(circle, rgba(176,137,90,.22) 0%, transparent 65%);
+  filter: blur(30px);
+  pointer-events: none;
+}
+.master-content { position: relative; z-index: 2; max-width: 800px; }
+.master-badge {
+  position: absolute;
+  top: 36px; right: 36px;
+  padding: 8px 16px;
+  border: 1px solid var(--gold);
+  color: var(--gold);
+  font-size: 0.62rem;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  z-index: 3;
+}
+.master h3 {
+  font-size: clamp(2rem, 3.6vw, 2.8rem);
+  margin: 18px 0 14px;
+  line-height: 1.12;
+}
+.master h3 em { font-style: italic; color: var(--gold); font-weight: 300; }
+.master-sub {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-style: italic;
+  font-size: 1.2rem;
+  color: var(--gold);
+  margin-bottom: 32px;
+}
+.master-meta {
+  display: flex; flex-wrap: wrap; gap: 28px 40px;
+  padding: 28px 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 36px;
+}
+.master-meta div {
+  display: flex; flex-direction: column; gap: 6px;
+}
+.master-meta dt {
+  font-size: 0.65rem;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--dim);
+  font-weight: 300;
+}
+.master-meta dd {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 1.1rem;
+  color: var(--cream);
+}
+.master-options {
+  display: grid; grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin: 28px 0 40px;
+}
+.master-option {
+  padding: 26px 28px;
+  border: 1px solid var(--line);
+  position: relative;
+}
+.master-option strong {
+  display: block;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 1.4rem;
+  color: var(--gold);
+  font-weight: 400;
+  margin-bottom: 8px;
+}
+.master-option span {
+  font-size: 0.85rem;
+  color: var(--dim);
+  letter-spacing: 0.04em;
+}
+.master-certif {
+  font-size: 0.72rem;
+  letter-spacing: 0.22em;
+  color: var(--gold);
+  margin-bottom: 32px;
+  text-transform: uppercase;
+}
+.master .btn-gold { display: inline-flex; }
+@media (max-width: 768px) {
+  .master-card { padding: 56px 28px; }
+  .master-badge { top: 22px; right: 22px; padding: 6px 12px; font-size: 0.55rem; }
+  .master-options { grid-template-columns: 1fr; }
+}
+
+/* ════════════════════════════════════════
+   8. FORMATIONS
+   ════════════════════════════════════════ */
+.formations { background: var(--cream); }
+.section-head {
+  display: flex; justify-content: space-between; align-items: flex-end;
+  margin-bottom: 80px;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+.section-head h2 { max-width: 700px; }
+.section-head h2 em { font-style: italic; color: var(--gold); }
+.section-head .head-link {
+  font-size: 0.78rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--ink);
+  border-bottom: 1px solid var(--gold);
+  padding-bottom: 6px;
+  transition: color .3s;
+}
+.section-head .head-link:hover { color: var(--gold); }
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0;
+  border-top: 1px solid var(--line);
+  border-left: 1px solid var(--line);
+}
+.card {
+  position: relative;
+  padding: 48px 40px 56px;
+  background: var(--cream);
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  transition: background .35s var(--ease);
+  display: flex; flex-direction: column;
+  min-height: 480px;
+}
+.card:hover { background: var(--parch); }
+.card::after {
+  content: ""; position: absolute;
+  left: 0; bottom: 0;
+  height: 2px; width: 100%;
+  background: var(--gold);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform .5s var(--ease);
+}
+.card:hover::after { transform: scaleX(1); }
+.card-num {
+  position: absolute;
+  top: 24px; right: 32px;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 5rem;
+  font-weight: 300;
+  color: var(--line);
+  line-height: 1;
+  transition: color .35s;
+}
+.card:hover .card-num { color: var(--gold-dim); }
+.card-icon {
+  width: 56px; height: 56px;
+  border: 1px solid var(--gold);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  margin-bottom: 32px;
+  color: var(--gold);
+  position: relative; z-index: 1;
+}
+.card-icon svg { width: 22px; height: 22px; }
+.card-cat {
+  font-size: 0.62rem;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--mid);
+  margin-bottom: 14px;
+  font-weight: 400;
+}
+.card h3 {
+  font-size: 1.55rem;
+  margin-bottom: 16px;
+  color: var(--ink);
+  line-height: 1.18;
+}
+.card h3 em { color: var(--gold); font-style: italic; font-weight: 300; }
+.card-desc {
+  font-size: 0.9rem;
+  color: var(--mid);
+  line-height: 1.65;
+  margin-bottom: 22px;
+  font-weight: 300;
+}
+.card-modules {
+  list-style: none;
+  margin-bottom: 22px;
+  display: grid; gap: 6px;
+}
+.card-modules li {
+  font-size: 0.82rem;
+  color: var(--ink);
+  padding-left: 16px;
+  position: relative;
+  font-weight: 300;
+}
+.card-modules li::before {
+  content: ""; position: absolute;
+  left: 0; top: 11px;
+  width: 8px; height: 1px;
+  background: var(--gold);
+}
+.card-badges {
+  display: flex; flex-wrap: wrap; gap: 8px;
+  margin-top: auto;
+  padding-top: 20px;
+}
+.tag {
+  display: inline-block;
+  padding: 5px 11px;
+  border: 1px solid var(--line-strong);
+  font-size: 0.62rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--mid);
+  font-weight: 400;
+}
+.card-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 24px;
+  font-size: 0.72rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--gold);
+  font-weight: 400;
+  border-bottom: 1px solid transparent;
+  padding-bottom: 4px;
+  align-self: flex-start;
+  transition: border-color .3s, gap .3s var(--ease);
+}
+.card-link:hover { border-bottom-color: var(--gold); gap: 14px; }
+@media (max-width: 1023px) { .cards-grid { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 640px) { .cards-grid { grid-template-columns: 1fr; } .card { min-height: auto; } }
+
+/* ════════════════════════════════════════
+   9. PARTENARIAT
+   ════════════════════════════════════════ */
+.partenariat {
+  background: var(--cream);
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  padding: 120px 0;
+}
+.part-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+  border-top: 1px solid var(--line);
+  border-left: 1px solid var(--line);
+}
+.part-card {
+  padding: 56px 48px;
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  position: relative;
+  background: var(--cream);
+  transition: background .35s;
+}
+.part-card:hover { background: var(--parch); }
+.part-badge {
+  display: inline-block;
+  padding: 5px 12px;
+  border: 1px solid var(--gold);
+  color: var(--gold);
+  font-size: 0.6rem;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  margin-bottom: 22px;
+}
+.part-card h3 {
+  font-size: 1.7rem;
+  margin-bottom: 14px;
+}
+.part-card .card-cat { margin-bottom: 18px; }
+.part-card .card-desc { margin-bottom: 22px; }
+.part-card .card-modules { margin-bottom: 26px; }
+@media (max-width: 768px) { .part-grid { grid-template-columns: 1fr; } }
+
+/* ════════════════════════════════════════
+   10. SEMINAIRES / HUMANLAB
+   ════════════════════════════════════════ */
+.seminaires {
+  background: var(--ink);
+  color: var(--cream);
+}
+.semi-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+  border-top: 1px solid var(--line);
+  border-left: 1px solid var(--line);
+}
+.semi-card {
+  padding: 80px 60px;
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  position: relative;
+  overflow: hidden;
+}
+.semi-card .section-tag { color: var(--gold); margin-bottom: 24px; }
+.semi-card h3 {
+  font-size: clamp(2rem, 3vw, 2.6rem);
+  margin-bottom: 22px;
+  color: var(--cream);
+}
+.semi-card h3 em { color: var(--gold); font-style: italic; }
+.semi-card p {
+  color: var(--dim);
+  margin-bottom: 32px;
+  line-height: 1.7;
+  font-weight: 300;
+}
+.semi-card .card-link { color: var(--gold); }
+.semi-card .card-link:hover { border-bottom-color: var(--gold); }
+@media (max-width: 768px) { .semi-grid { grid-template-columns: 1fr; } .semi-card { padding: 56px 28px; } }
+
+/* ════════════════════════════════════════
+   11. TESTIMONIALS
+   ════════════════════════════════════════ */
+.testi { background: var(--parch); }
+.testi-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 48px;
+}
+.testi-card {
+  padding: 56px 44px;
+  background: var(--cream);
+  border: 1px solid var(--line);
+  position: relative;
+  transition: transform .4s var(--ease), border-color .4s;
+}
+.testi-card:hover { transform: translateY(-4px); border-color: var(--gold-dim); }
+.testi-card::before {
+  content: "«";
+  position: absolute;
+  top: 14px; left: 24px;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 6rem;
+  color: var(--gold);
+  opacity: 0.28;
+  line-height: 1;
+}
+.testi-quote {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-style: italic;
+  font-weight: 300;
+  font-size: 1.18rem;
+  line-height: 1.55;
+  color: var(--ink);
+  margin: 36px 0 36px;
+  position: relative; z-index: 1;
+}
+.testi-author {
+  border-top: 1px solid var(--line);
+  padding-top: 22px;
+}
+.testi-author strong {
+  display: block;
+  font-family: 'Outfit', sans-serif;
+  font-size: 0.78rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--gold);
+  font-weight: 500;
+  font-variant: small-caps;
+  margin-bottom: 4px;
+}
+.testi-author span {
+  font-size: 0.78rem;
+  color: var(--mid);
+  letter-spacing: 0.04em;
+}
+@media (max-width: 1023px) { .testi-grid { grid-template-columns: 1fr; gap: 32px; } }
+
+/* ════════════════════════════════════════
+   12. CERTIFICATIONS
+   ════════════════════════════════════════ */
+.certifs { background: var(--cream); text-align: center; }
+.certifs h2 { margin-bottom: 16px; }
+.certifs h2 em { font-style: italic; color: var(--gold); }
+.certifs .sub {
+  color: var(--mid);
+  max-width: 580px; margin: 0 auto 80px;
+  font-size: 1.05rem;
+  line-height: 1.65;
+}
+.certif-row {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 32px;
+  align-items: start;
+}
+.certif {
+  display: flex; flex-direction: column; align-items: center; gap: 18px;
+  padding: 12px;
+}
+.certif-circle {
+  width: 110px; height: 110px;
+  border: 1px solid var(--gold);
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  color: var(--gold);
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  text-align: center;
+  font-size: 0.85rem;
+  line-height: 1.15;
+  padding: 14px;
+  transition: background .4s var(--ease), color .4s, transform .4s var(--ease);
+}
+.certif:hover .certif-circle { background: var(--gold); color: var(--cream); transform: translateY(-4px); }
+.certif-circle strong { display: block; font-size: 1.15rem; font-weight: 400; letter-spacing: 0.04em; }
+.certif span.label {
+  font-size: 0.7rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--mid);
+  max-width: 160px;
+  font-weight: 400;
+}
+@media (max-width: 1023px) { .certif-row { grid-template-columns: repeat(3, 1fr); gap: 36px; } }
+@media (max-width: 640px) { .certif-row { grid-template-columns: 1fr 1fr; gap: 28px; } .certif-circle { width: 96px; height: 96px; } }
+
+/* ════════════════════════════════════════
+   13. TEAM
+   ════════════════════════════════════════ */
+.team {
+  background: var(--cream);
+  border-top: 1px solid var(--line);
+  text-align: center;
+  padding: 120px 0;
+}
+.team h2 { margin-bottom: 18px; }
+.team h2 em { font-style: italic; color: var(--gold); }
+.team p { color: var(--mid); max-width: 560px; margin: 0 auto 56px; font-size: 1.05rem; line-height: 1.7; }
+.team-silhouettes {
+  display: flex; justify-content: center; align-items: flex-end;
+  gap: 28px;
+  margin-bottom: 56px;
+}
+.silhouette {
+  width: 120px; height: 160px;
+  background: linear-gradient(180deg, var(--gold-dim) 0%, var(--parch) 100%);
+  border-radius: 60px 60px 4px 4px;
+  position: relative;
+  border: 1px solid var(--line);
+}
+.silhouette::before {
+  content: ""; position: absolute;
+  top: 18px; left: 50%;
+  transform: translateX(-50%);
+  width: 48px; height: 48px;
+  background: var(--gold);
+  border-radius: 50%;
+  opacity: .55;
+}
+.silhouette:nth-child(2) { height: 180px; width: 130px; }
+@media (max-width: 640px) { .silhouette { width: 80px; height: 110px; } .silhouette:nth-child(2) { width: 90px; height: 130px; } .silhouette::before { width: 36px; height: 36px; } }
+
+/* ════════════════════════════════════════
+   14. CTA FINAL
+   ════════════════════════════════════════ */
+.cta-final {
+  background: var(--ink);
+  color: var(--cream);
+  position: relative;
+  overflow: hidden;
+}
+.cta-final::after {
+  content: "";
+  position: absolute;
+  right: -15%; top: -20%;
+  width: 700px; height: 700px;
+  background: radial-gradient(circle, rgba(176,137,90,.25) 0%, transparent 65%);
+  filter: blur(40px);
+  pointer-events: none;
+  animation: breathe 11s ease-in-out infinite;
+}
+.cta-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 100px;
+  align-items: center;
+  position: relative;
+  z-index: 2;
+}
+.cta-left .section-tag { color: var(--gold); }
+.cta-left h2 {
+  font-size: clamp(2.2rem, 3.8vw, 3.4rem);
+  line-height: 1.1;
+  margin-bottom: 28px;
+  color: var(--cream);
+}
+.cta-left h2 em { font-style: italic; color: var(--gold); font-weight: 300; }
+.cta-left p {
+  color: var(--dim);
+  font-size: 1.05rem;
+  line-height: 1.75;
+  margin-bottom: 40px;
+  font-weight: 300;
+  max-width: 480px;
+}
+.cta-alt {
+  display: flex; flex-direction: column; gap: 12px;
+  margin-top: 32px;
+  font-size: 0.85rem;
+  color: var(--dim);
+}
+.cta-alt a { color: var(--gold); border-bottom: 1px solid var(--gold-dim); padding-bottom: 2px; transition: border-color .3s; }
+.cta-alt a:hover { border-color: var(--gold); }
+
+.cta-form {
+  background: rgba(247,243,238,.04);
+  border: 1px solid var(--line);
+  padding: 48px 44px;
+  backdrop-filter: blur(8px);
+}
+.cta-form label {
+  display: block;
+  font-size: 0.7rem;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 14px;
+  font-weight: 400;
+}
+.cta-form input[type="text"], .cta-form input[type="email"] {
+  width: 100%;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--line-strong);
+  padding: 14px 0;
+  color: var(--cream);
+  font-size: 1rem;
+  margin-bottom: 28px;
+  transition: border-color .3s, color .3s;
+  outline: none;
+  font-weight: 300;
+  letter-spacing: 0.02em;
+}
+.cta-form input::placeholder { color: var(--dim); }
+.cta-form input:focus { border-color: var(--gold); }
+.cta-form .btn { width: 100%; justify-content: center; padding: 18px; }
+.cta-form .feedback {
+  margin-top: 18px;
+  font-size: 0.82rem;
+  color: var(--gold);
+  min-height: 22px;
+  letter-spacing: 0.06em;
+}
+.cta-form .feedback.error { color: #d4856a; }
+
+@media (max-width: 1023px) { .cta-grid { grid-template-columns: 1fr; gap: 56px; } }
+@media (max-width: 640px) { .cta-form { padding: 36px 28px; } }
+
+/* ════════════════════════════════════════
+   15. FOOTER
+   ════════════════════════════════════════ */
+.footer {
+  background: var(--ink);
+  color: var(--dim);
+  padding: 90px 0 40px;
+  border-top: 1px solid var(--line);
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr 1fr 1.3fr;
+  gap: 60px;
+  padding-bottom: 64px;
+  border-bottom: 1px solid var(--line);
+}
+.footer h4 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 0.68rem;
+  letter-spacing: 0.32em;
+  text-transform: uppercase;
+  color: var(--mid);
+  font-weight: 300;
+  margin-bottom: 26px;
+}
+.footer .brand {
+  font-size: 2rem;
+  letter-spacing: 0.22em;
+  color: var(--cream);
+  margin-bottom: 18px;
+  display: block;
+}
+.footer-tag {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-style: italic;
+  font-size: 1.15rem;
+  color: var(--gold);
+  margin-bottom: 18px;
+}
+.footer-about {
+  font-size: 0.85rem;
+  color: var(--dim);
+  line-height: 1.7;
+  max-width: 280px;
+}
+.footer-links { list-style: none; display: grid; gap: 12px; }
+.footer-links a {
+  font-size: 0.85rem;
+  color: var(--dim);
+  transition: color .25s;
+  letter-spacing: 0.02em;
+}
+.footer-links a:hover { color: var(--gold); }
+.footer-contact a, .footer-contact address {
+  font-size: 0.85rem;
+  color: var(--dim);
+  font-style: normal;
+  line-height: 1.7;
+  display: block;
+  margin-bottom: 14px;
+  transition: color .25s;
+}
+.footer-contact a:hover { color: var(--gold); }
+
+.footer-bottom {
+  padding-top: 32px;
+  display: flex; justify-content: space-between; align-items: center;
+  flex-wrap: wrap; gap: 16px;
+  font-size: 0.72rem;
+  color: var(--mid);
+  letter-spacing: 0.1em;
+}
+.footer-bottom strong { color: var(--dim); font-weight: 400; }
+.footer-bottom .sep { color: var(--gold); margin: 0 12px; }
+
+@media (max-width: 1023px) { .footer-grid { grid-template-columns: 1fr 1fr; gap: 48px; } }
+@media (max-width: 640px) { .footer-grid { grid-template-columns: 1fr; } }
+
+/* Utility */
+.no-wrap { white-space: nowrap; }
+</style>
+</head>
+<body>
+
+<!-- Custom cursor -->
+<div class="cursor-dot" aria-hidden="true"></div>
+<div class="cursor-ring" aria-hidden="true"></div>
+
+<!-- ═══ NAV ═══ -->
+<nav class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#top" class="brand" aria-label="IIRHD - Accueil">IIR<span class="h">H</span>D</a>
+    <div class="nav-links">
+      <a href="#master">Masters</a>
+      <div class="nav-group">
+        <button class="nav-trigger" aria-haspopup="true" aria-expanded="false">
+          Formations
+          <svg viewBox="0 0 10 10" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2 4l3 3 3-3"/></svg>
+        </button>
+        <div class="nav-dropdown" role="menu">
+          <a href="https://www.iirhd.com/coaching/" target="_blank" rel="noopener">Coaching <small>Coaching Intégral · Mastering</small></a>
+          <a href="https://www.iirhd.com/pnl/" target="_blank" rel="noopener">PNL <small>Essentiel · Praticien · Maître</small></a>
+          <a href="https://www.iirhd.com/enneagramme/" target="_blank" rel="noopener">Ennéagramme <small>Praticien · iEQ9 — 21 & 36 CCEU</small></a>
+          <a href="https://www.iirhd.com/cbca/" target="_blank" rel="noopener">CBCA <small>ESaC · ETaC</small></a>
+          <a href="https://www.iirhd.com/ttt/" target="_blank" rel="noopener">Train the Trainer <small>Formation de formateur — 24 CCEU</small></a>
+          <a href="https://www.iirhd.com/emotional-freedom-technique-eft/" target="_blank" rel="noopener">EFT & Coaching</a>
+          <a href="https://www.iirhd.com/coaching-spirales/" target="_blank" rel="noopener">Spirale Dynamique <small>32 CCEU ICF</small></a>
+          <a href="https://www.iirhd.com/ocgt/" target="_blank" rel="noopener">Orientation & Carrière</a>
+          <a href="https://www.iirhd.com/approche-entretien/" target="_blank" rel="noopener">Approche de l'entretien</a>
+          <a href="https://www.iirhd.com/hypnose/" target="_blank" rel="noopener">Hypnose moderne</a>
+          <a href="https://www.iirhd.com/psychotraumatisme/" target="_blank" rel="noopener">Psychotraumatisme</a>
+          <a href="https://www.iirhd.com/digital/" target="_blank" rel="noopener">Communication numérique</a>
+          <a href="https://www.iirhd.com/formations-tatwa/" target="_blank" rel="noopener">Tatwa <small>Partenariat</small></a>
+          <a href="https://www.iirhd.com/lss/" target="_blank" rel="noopener">Lean Six-Sigma <small>Partenariat</small></a>
+        </div>
+      </div>
+      <a href="#seminaires">Séminaires</a>
+      <a href="#humanlab">HumanLab</a>
+      <a href="#equipe">Notre équipe</a>
+    </div>
+    <a href="tel:+352661500242" class="nav-tel">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.72 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.35 1.85.59 2.81.72A2 2 0 0 1 22 16.92z"/></svg>
+      +352 661 500 242
+    </a>
+    <a href="#cta" class="btn btn-mini"><span>Réserver</span></a>
+    <button class="hamburger" aria-label="Menu" id="hamburger">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Mobile menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#master">Masters</a>
+  <a href="#formations">Formations</a>
+  <div class="mob-sublist">
+    <a href="https://www.iirhd.com/coaching/" target="_blank" rel="noopener">Coaching</a>
+    <a href="https://www.iirhd.com/pnl/" target="_blank" rel="noopener">PNL</a>
+    <a href="https://www.iirhd.com/enneagramme/" target="_blank" rel="noopener">Ennéagramme</a>
+    <a href="https://www.iirhd.com/cbca/" target="_blank" rel="noopener">CBCA</a>
+    <a href="https://www.iirhd.com/ttt/" target="_blank" rel="noopener">Train the Trainer</a>
+    <a href="https://www.iirhd.com/emotional-freedom-technique-eft/" target="_blank" rel="noopener">EFT & Coaching</a>
+    <a href="https://www.iirhd.com/coaching-spirales/" target="_blank" rel="noopener">Spirale Dynamique</a>
+    <a href="https://www.iirhd.com/ocgt/" target="_blank" rel="noopener">Orientation & Carrière</a>
+    <a href="https://www.iirhd.com/approche-entretien/" target="_blank" rel="noopener">Approche de l'entretien</a>
+    <a href="https://www.iirhd.com/hypnose/" target="_blank" rel="noopener">Hypnose moderne</a>
+    <a href="https://www.iirhd.com/psychotraumatisme/" target="_blank" rel="noopener">Psychotraumatisme</a>
+    <a href="https://www.iirhd.com/digital/" target="_blank" rel="noopener">Communication numérique</a>
+  </div>
+  <a href="#seminaires">Séminaires</a>
+  <a href="#humanlab">HumanLab</a>
+  <a href="#equipe">Notre équipe</a>
+  <a href="tel:+352661500242" class="mob-tel">+352 661 500 242</a>
+  <a href="#cta" class="btn"><span>Réserver une session</span></a>
+</div>
+
+<!-- ═══ HERO ═══ -->
+<header class="hero" id="top">
+  <div class="hero-grid"></div>
+  <div class="hero-orb"></div>
+  <div class="shell hero-content hero-fade">
+    <p class="eyebrow">Luxembourg <span class="dot">·</span> Certifié ISO 9001 <span class="dot">·</span> Accrédité ICF</p>
+    <h1>Devenez la <em>meilleure version</em> de votre potentiel.</h1>
+    <p class="lede">Formations certifiantes en Coaching, PNL, Leadership et Développement Humain — conçues pour ceux qui refusent le statu quo.</p>
+    <div class="hero-ctas">
+      <a href="#cta" class="btn"><span>Réserver votre session de diagnostic</span></a>
+      <a href="#formations" class="link-arrow">Découvrir nos formations <span>↓</span></a>
+    </div>
+  </div>
+  <div class="scroll-indicator">Découvrir</div>
+</header>
+
+<!-- ═══ PROOF ═══ -->
+<section class="proof" id="proof" style="padding: 0;">
+  <div class="proof-grid">
+    <div class="proof-item">
+      <div class="proof-num" data-count="15" data-prefix="+">+0</div>
+      <div class="proof-label">Ans d'expérience</div>
+    </div>
+    <div class="proof-item">
+      <div class="proof-num" data-count="30" data-prefix="+">+0</div>
+      <div class="proof-label">Formations certifiantes</div>
+    </div>
+    <div class="proof-item">
+      <div class="proof-num" data-count="3">0</div>
+      <div class="proof-label">Langues d'enseignement</div>
+    </div>
+    <div class="proof-item">
+      <div class="proof-num" data-static="ISO">ISO</div>
+      <div class="proof-label">9001 Certifié</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ ABOUT ═══ -->
+<section class="about" id="about">
+  <div class="shell">
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p class="section-tag">Notre mission</p>
+        <h2>L'Institut International de <em>Recherche & Développement Humain</em></h2>
+        <p class="about-subtitle">Centre de formations professionnelles en développement humain & professionnel.</p>
+        <p>Depuis plus de quinze ans, l'IIRHD accompagne celles et ceux qui veulent transformer leur posture professionnelle en levier d'impact. Nous croyons qu'une formation rigoureuse — adossée à des certifications internationales — change autant les personnes que les organisations qu'elles servent.</p>
+        <p>Implanté à Luxembourg, accrédité ISO 9001 et reconnu par l'International Coaching Federation, l'institut conjugue exigence académique, pratique de terrain et accompagnement humain.</p>
+      </div>
+      <ul class="about-list reveal-stagger">
+        <li><span class="num">01</span><span class="txt"><strong>Formations professionnelles continues</strong> <span>— Coaching, PNL, Leadership et Management : art de diriger, Ennéagramme.</span></span></li>
+        <li><span class="num">02</span><span class="txt"><strong>Gestion des ressources humaines</strong> <span>— Motivation Intrinsèque, Metaprofil, évaluation, recrutement, profiling, gestion du potentiel & des talents.</span></span></li>
+        <li><span class="num">03</span><span class="txt"><strong>Formation de formateurs</strong> <span>— Devenir transmetteur de connaissance, en public et en groupe.</span></span></li>
+        <li><span class="num">04</span><span class="txt"><strong>Risques psycho-sociaux</strong> <span>— Gestion et prévention du stress en milieu professionnel.</span></span></li>
+        <li><span class="num">05</span><span class="txt"><strong>Séminaires & stages</strong> <span>— Ennéagramme, estime de soi, confiance en soi, gestion du stress, orientation de carrière, relation de couple.</span></span></li>
+        <li><span class="num">06</span><span class="txt"><strong>Stages pour les jeunes</strong> <span>— Orientation professionnelle et relations intimes.</span></span></li>
+        <li><span class="num">07</span><span class="txt"><strong>Conférences & Soirées à Thèmes</strong> <span>— Une communauté autour du développement humain.</span></span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ MASTER ═══ -->
+<section class="master" id="master">
+  <div class="shell">
+    <div class="section-head reveal" style="margin-bottom: 60px;">
+      <div>
+        <p class="section-tag">Nos Masters</p>
+        <h2>Un programme phare, pensé comme un <em>chemin de transformation</em>.</h2>
+      </div>
+    </div>
+    <div class="master-card reveal">
+      <div class="master-orb"></div>
+      <span class="master-badge">Master</span>
+      <div class="master-content">
+        <p class="card-cat" style="color: var(--gold); letter-spacing: 0.32em;">Formations certifiantes</p>
+        <h3>Master in Human Capital Development<br><em>Mentor · Coach · Mediator</em></h3>
+        <p class="master-sub">Human Resources & Leadership</p>
+
+        <dl class="master-meta">
+          <div>
+            <dt>Durée</dt>
+            <dd>28 jours · 10 modules</dd>
+          </div>
+          <div>
+            <dt>Certificate ID</dt>
+            <dd>LUX1312430121CAB1</dd>
+          </div>
+          <div>
+            <dt>Format</dt>
+            <dd>Présentiel · Luxembourg</dd>
+          </div>
+        </dl>
+
+        <p style="color: var(--dim); font-size: 0.95rem; line-height: 1.75; max-width: 620px; margin-bottom: 8px;">
+          Deux options pour bâtir votre parcours en fonction de votre ambition et de la reconnaissance académique recherchée.
+        </p>
+
+        <div class="master-options">
+          <div class="master-option">
+            <strong>Option A — DAS</strong>
+            <span>1 050 CPD · 35 ECTS<br>Équivalent d'un DAS</span>
+          </div>
+          <div class="master-option">
+            <strong>Option B — MAS</strong>
+            <span>1 800 CPD · 60 ECTS<br>Équivalent d'un MAS</span>
+          </div>
+        </div>
+
+        <a href="https://www.iirhd.com/master-human-capital-development/" target="_blank" rel="noopener" class="btn btn-gold"><span>Découvrir ce Master →</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FORMATIONS ═══ -->
+<section class="formations" id="formations">
+  <div class="shell">
+    <div class="section-head reveal">
+      <div>
+        <p class="section-tag">Catalogue</p>
+        <h2>Nos <em>formations</em>.</h2>
+      </div>
+      <a href="https://www.iirhd.com/prochaines-formations/" target="_blank" rel="noopener" class="head-link">Être tenu informé des prochaines formations →</a>
+    </div>
+
+    <div class="cards-grid reveal-stagger">
+      <!-- 01 — Coaching -->
+      <article class="card">
+        <span class="card-num">01</span>
+        <div class="card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg>
+        </div>
+        <p class="card-cat">Formations certifiantes</p>
+        <h3>Coaching</h3>
+        <p class="card-desc">Ces formations s'adressent à toute personne souhaitant acquérir des compétences et des outils pour accompagner et susciter des changements.</p>
+        <ul class="card-modules">
+          <li>Formation Coaching Intégral (PAI)</li>
+          <li>Formation Mastering the Coaching</li>
+        </ul>
+        <div class="card-badges"><span class="tag">Certifiant</span></div>
+        <a href="https://www.iirhd.com/coaching/" target="_blank" rel="noopener" class="card-link">Découvrir →</a>
+      </article>
+
+      <!-- 02 — Ennéagramme -->
+      <article class="card">
+        <span class="card-num">02</span>
+        <div class="card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="9"/><path d="M12 3v18M3 12h18M5 5l14 14M19 5L5 19"/></svg>
+        </div>
+        <p class="card-cat">Formations Certifiantes</p>
+        <h3>Ennéagramme</h3>
+        <p class="card-desc">Mieux comprendre comment vous mobilisez votre énergie pour devenir plus efficace, productif et pro-actif dans vos environnements personnel et professionnel.</p>
+        <ul class="card-modules">
+          <li>Formation de Praticien</li>
+          <li>Formation aux Outils iEQ9</li>
+        </ul>
+        <div class="card-badges">
+          <span class="tag">21 CCEU ICF</span>
+          <span class="tag">36 CCEU ICF</span>
+        </div>
+        <a href="https://www.iirhd.com/enneagramme/" target="_blank" rel="noopener" class="card-link">Découvrir →</a>
+      </article>
+
+      <!-- 03 — PNL -->
+      <article class="card">
+        <span class="card-num">03</span>
+        <div class="card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 2a7 7 0 0 0-7 7c0 3 2 5 2 7v3a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2v-3c0-2 2-4 2-7a7 7 0 0 0-7-7z"/><path d="M9 22h6"/></svg>
+        </div>
+        <p class="card-cat">Formations certifiantes en PNL</p>
+        <h3>Programmation Neuro-Linguistique</h3>
+        <p class="card-desc">Pour celles et ceux qui considèrent la communication et le développement des ressources humaines comme un élément central de leur vie et de leur activité.</p>
+        <ul class="card-modules">
+          <li>Formation PNL Essentiel</li>
+          <li>Formation Praticien PNL</li>
+          <li>Formation Maître Praticien PNL</li>
+        </ul>
+        <div class="card-badges"><span class="tag">3 niveaux</span></div>
+        <a href="https://www.iirhd.com/pnl/" target="_blank" rel="noopener" class="card-link">Découvrir →</a>
+      </article>
+
+      <!-- 04 — EFT -->
+      <article class="card">
+        <span class="card-num">04</span>
+        <div class="card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        </div>
+        <p class="card-cat">Technique de libération émotionnelle</p>
+        <h3>EFT & Coaching</h3>
+        <p class="card-desc">Emotional Freedom Technique appliquée au Coaching. Un outil corporel et énergétique pour désamorcer ce qui bloque et accompagner le changement durable.</p>
+        <div class="card-badges"><span class="tag">EFT</span><span class="tag">Coaching</span></div>
+        <a href="https://www.iirhd.com/emotional-freedom-technique-eft/" target="_blank" rel="noopener" class="card-link">Découvrir →</a>
+      </article>
+
+      <!-- 05 — CBCA -->
+      <article class="card">
+        <span class="card-num">05</span>
+        <div class="card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7z"/><circle cx="12" cy="12" r="3"/></svg>
+        </div>
+        <p class="card-cat">Formations certifiantes en CBCA</p>
+        <h3>Communication & Analyse du Comportement</h3>
+        <p class="card-desc">Analyser vos émotions et celles des autres, décrypter les comportements et évaluer la véracité et le niveau de crédibilité d'un discours.</p>
+        <ul class="card-modules">
+          <li>Formation ESaC</li>
+          <li>Formation ETaC</li>
+        </ul>
+        <div class="card-badges"><span class="tag">ESaC</span><span class="tag">ETaC</span></div>
+        <a href="https://www.iirhd.com/cbca/" target="_blank" rel="noopener" class="card-link">Découvrir →</a>
+      </article>
+
+      <!-- 06 — Orientation -->
+      <article class="card">
+        <span class="card-num">06</span>
+        <div class="card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="9"/><path d="M16 8l-5 5-3-3-3 3"/></svg>
+        </div>
+        <p class="card-cat">Formation certifiante</p>
+        <h3>Orientation & Carrière</h3>
+        <p class="card-desc"><em class="serif italic" style="color: var(--gold);">De la cohérence existentielle à la cohérence professionnelle.</em> Explorer ses valeurs, ses talents, son style de management — et identifier l'essence de ce que l'on veut donner à sa vie.</p>
+        <ul class="card-modules">
+          <li>Formation en Orientation de Carrière & Gestion du Talent</li>
+        </ul>
+        <div class="card-badges"><span class="tag">Talent</span></div>
+        <a href="https://www.iirhd.com/ocgt/" target="_blank" rel="noopener" class="card-link">Découvrir →</a>
+      </article>
+
+      <!-- 07 — Train the Trainer -->
+      <article class="card">
+        <span class="card-num">07</span>
+        <div class="card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 11l9-7 9 7v9a2 2 0 0 1-2 2h-4v-7H10v7H6a2 2 0 0 1-2-2v-9z"/></svg>
+        </div>
+        <p class="card-cat">Formation certifiante</p>
+        <h3>Train the Trainer</h3>
+        <p class="card-desc">Vous prenez la parole en public, intervenez dans des groupes : renforcez l'impact de vos expressions avec une plus-value unique.</p>
+        <ul class="card-modules">
+          <li>Formation de formateur</li>
+        </ul>
+        <div class="card-badges"><span class="tag">24 CCEU ICF</span></div>
+        <a href="https://www.iirhd.com/ttt/" target="_blank" rel="noopener" class="card-link">Découvrir →</a>
+      </article>
+
+      <!-- 08 — Spirale Dynamique -->
+      <article class="card">
+        <span class="card-num">08</span>
+        <div class="card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M12 2a10 10 0 1 0 0 20 8 8 0 1 0 0-16 6 6 0 1 0 0 12 4 4 0 1 0 0-8 2 2 0 1 0 0 4"/></svg>
+        </div>
+        <p class="card-cat">Formation Certifiante</p>
+        <h3>Coacher avec la spirale dynamique</h3>
+        <p class="card-desc">Une formation pratique sur l'accompagnement des collectifs et des individus, pour faire converger les modes de pensée vers un but commun d'évolution.</p>
+        <div class="card-badges"><span class="tag">32 CCEU ICF</span></div>
+        <a href="https://www.iirhd.com/coaching-spirales/" target="_blank" rel="noopener" class="card-link">Découvrir →</a>
+      </article>
+
+      <!-- 09 — Approche de l'entretien -->
+      <article class="card">
+        <span class="card-num">09</span>
+        <div class="card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+        </div>
+        <p class="card-cat">Relation d'aide</p>
+        <h3>Approche de l'entretien</h3>
+        <p class="card-desc">Une première approche de l'entretien non directif et des hypothèses de travail dans l'accompagnement. Outils théoriques, analyses de cas et flexibilité de la pratique.</p>
+        <div class="card-badges"><span class="tag">Accompagnement</span></div>
+        <a href="https://www.iirhd.com/approche-entretien/" target="_blank" rel="noopener" class="card-link">Découvrir →</a>
+      </article>
+
+      <!-- 10 — Psychotraumatisme -->
+      <article class="card">
+        <span class="card-num">10</span>
+        <div class="card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78L12 21.23l8.84-8.84a5.5 5.5 0 0 0 0-7.78z"/><path d="M9 12h2l1-3 2 6 1-3h2"/></svg>
+        </div>
+        <p class="card-cat">Santé & Relation d'aide</p>
+        <h3>Formation de base au psychotraumatisme</h3>
+        <p class="card-desc">À destination des professionnels de la santé et de la relation d'aide. Mieux comprendre le trauma, ses répercussions et l'accompagnement des personnes victimes, ponctué de vignettes cliniques.</p>
+        <div class="card-badges"><span class="tag">Clinique</span></div>
+        <a href="https://www.iirhd.com/psychotraumatisme/" target="_blank" rel="noopener" class="card-link">Découvrir →</a>
+      </article>
+
+      <!-- 11 — Communication numérique -->
+      <article class="card">
+        <span class="card-num">11</span>
+        <div class="card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/></svg>
+        </div>
+        <p class="card-cat">Outils & Compétences</p>
+        <h3>Communication numérique & outils interactifs</h3>
+        <p class="card-desc">Un usage sûr, critique et responsable des technologies numériques. La confiance nécessaire pour les utiliser avec aisance et efficacité.</p>
+        <div class="card-badges"><span class="tag">Digital</span></div>
+        <a href="https://www.iirhd.com/digital/" target="_blank" rel="noopener" class="card-link">Découvrir →</a>
+      </article>
+
+      <!-- 12 — Hypnose -->
+      <article class="card">
+        <span class="card-num">12</span>
+        <div class="card-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5" fill="currentColor"/></svg>
+        </div>
+        <p class="card-cat">Formations certifiantes</p>
+        <h3>Hypnose</h3>
+        <p class="card-desc">L'hypnose est un outil intégrable à la plupart des orientations cliniques. Elle cherche à susciter des changements pour favoriser la reprise de confiance en soi et l'initiative personnelle.</p>
+        <ul class="card-modules">
+          <li>Formation Praticien en Hypnose</li>
+          <li>Formation Maître Praticien en Hypnose</li>
+        </ul>
+        <div class="card-badges"><span class="tag">2 niveaux</span></div>
+        <a href="https://www.iirhd.com/hypnose/" target="_blank" rel="noopener" class="card-link">Découvrir →</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ PARTENARIAT ═══ -->
+<section class="partenariat">
+  <div class="shell">
+    <div class="section-head reveal">
+      <div>
+        <p class="section-tag">En partenariat</p>
+        <h2>Nos formations <em>en partenariat</em>.</h2>
+      </div>
+    </div>
+
+    <div class="part-grid reveal-stagger">
+      <article class="part-card">
+        <span class="part-badge">Partenariat</span>
+        <p class="card-cat">Système Floral de Plantes Maîtresses</p>
+        <h3>Tatwa Transformation Process</h3>
+        <p class="card-desc">Les Essences Florales de Plantes Maîtresses Tatwa sont originaires des savoirs ancestraux des communautés indigènes d'Amazonie. Ces formations vous donnent les bases nécessaires pour comprendre la philosophie Tatwa et l'appliquer à travers le Système Floral.</p>
+        <ul class="card-modules">
+          <li>Practitioner Tatwa Transformation Process ©</li>
+          <li>Master Practitioner Tatwa Transformation Process ©</li>
+        </ul>
+        <a href="https://www.iirhd.com/formations-tatwa/" target="_blank" rel="noopener" class="card-link">Découvrir →</a>
+      </article>
+
+      <article class="part-card">
+        <span class="part-badge">Partenariat</span>
+        <p class="card-cat">Formations certifiantes en LSS</p>
+        <h3>Lean Six Sigma</h3>
+        <p class="card-desc">Les formations Résolution statistique de problème Lean et Six Sigma combinent la culture Lean, la méthodologie Six Sigma et la notion de « Learning by Doing » lors d'une implémentation d'un projet sur site en amélioration continue.</p>
+        <ul class="card-modules">
+          <li>Formation Lean</li>
+          <li>Formation Green Belt Lean Six Sigma</li>
+          <li>Formation Black Belt Lean Six Sigma</li>
+        </ul>
+        <a href="https://www.iirhd.com/lss/" target="_blank" rel="noopener" class="card-link">Découvrir →</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ SEMINAIRES + HUMANLAB ═══ -->
+<section class="seminaires" id="seminaires" style="padding: 0;">
+  <div class="semi-grid">
+    <div class="semi-card reveal" id="seminaires-card">
+      <p class="section-tag">Séminaires</p>
+      <h3>Séminaires & <em>Stages</em></h3>
+      <p>Développement personnel et professionnel — Ennéagramme, estime de soi, confiance en soi, gestion du stress, orientation de carrière, relation de couple. Stages pour les jeunes : orientation professionnelle, relations intimes. Conférences & Soirées à Thèmes en développement humain.</p>
+      <a href="https://www.iirhd.com/seminaires-ppi/" target="_blank" rel="noopener" class="card-link">Voir les séminaires →</a>
+    </div>
+    <div class="semi-card reveal" id="humanlab">
+      <p class="section-tag">HumanLab</p>
+      <h3><em>HumanLab</em></h3>
+      <p>Espace d'innovation et d'expérimentation dédié au développement humain. Là où les méthodes se confrontent à la vie réelle pour produire des outils, des conférences et des protocoles utiles.</p>
+      <a href="https://www.iirhd.com/humanlab/" target="_blank" rel="noopener" class="card-link">Découvrir HumanLab →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ TESTIMONIALS ═══ -->
+<section class="testi">
+  <div class="shell">
+    <div class="section-head reveal" style="margin-bottom: 60px;">
+      <div>
+        <p class="section-tag">Témoignages</p>
+        <h2>Ce qu'en disent <em>les anciens participants</em>.</h2>
+      </div>
+    </div>
+    <div class="testi-grid reveal-stagger">
+      <article class="testi-card">
+        <p class="testi-quote">La formation Coaching m'a fourni un cadre solide et des outils concrets que j'utilise chaque semaine avec mes équipes. Un investissement qui se mesure rapidement.</p>
+        <div class="testi-author">
+          <strong>Sophie M.</strong>
+          <span>DRH — Secteur bancaire, Luxembourg</span>
+        </div>
+      </article>
+      <article class="testi-card">
+        <p class="testi-quote">La PNL et l'Ennéagramme combinés ont profondément changé ma façon de communiquer. Je comprends enfin pourquoi certaines personnes réagissent comme elles le font.</p>
+        <div class="testi-author">
+          <strong>Thomas K.</strong>
+          <span>Manager Senior — Multinationale, Bruxelles</span>
+        </div>
+      </article>
+      <article class="testi-card">
+        <p class="testi-quote">Le Master en Human Capital Development m'a ouvert des portes que je ne soupçonnais pas. La qualité des formateurs et la rigueur du programme sont remarquables.</p>
+        <div class="testi-author">
+          <strong>Amira B.</strong>
+          <span>Responsable RH — Secteur public, Luxembourg</span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CERTIFICATIONS ═══ -->
+<section class="certifs">
+  <div class="shell">
+    <p class="section-tag reveal" style="justify-content: center; display: inline-flex;">Légitimité</p>
+    <h2 class="reveal">Reconnu. Certifié. <em>Accrédité.</em></h2>
+    <p class="sub reveal">Des standards internationaux pour une formation qui compte.</p>
+
+    <div class="certif-row reveal-stagger">
+      <div class="certif">
+        <div class="certif-circle"><span><strong>ISO</strong>9001:2015</span></div>
+        <span class="label">Certifié IAS</span>
+      </div>
+      <div class="certif">
+        <div class="certif-circle"><span><strong>ICF</strong>CCEU</span></div>
+        <span class="label">Crédits reconnus</span>
+      </div>
+      <div class="certif">
+        <div class="certif-circle"><span><strong>Coursera</strong>L2 · L3</span></div>
+        <span class="label">Excellence</span>
+      </div>
+      <div class="certif">
+        <div class="certif-circle"><span><strong>GD Lux</strong>Agréé</span></div>
+        <span class="label">Gouvernement du Luxembourg</span>
+      </div>
+      <div class="certif">
+        <div class="certif-circle"><span><strong>92 500€</strong>Capital</span></div>
+        <span class="label">Entreprise établie</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ TEAM ═══ -->
+<section class="team" id="equipe">
+  <div class="shell">
+    <p class="section-tag reveal" style="justify-content: center; display: inline-flex;">L'équipe</p>
+    <h2 class="reveal">Notre <em>équipe</em>.</h2>
+    <p class="reveal">Des formateurs certifiés, des praticiens expérimentés, des humains passionnés.</p>
+    <div class="team-silhouettes reveal-stagger" aria-hidden="true">
+      <div class="silhouette"></div>
+      <div class="silhouette"></div>
+      <div class="silhouette"></div>
+    </div>
+    <a href="https://www.iirhd.com/?page_id=23" target="_blank" rel="noopener" class="btn btn-ghost reveal"><span>Rencontrer l'équipe →</span></a>
+  </div>
+</section>
+
+<!-- ═══ CTA FINAL ═══ -->
+<section class="cta-final" id="cta">
+  <div class="shell">
+    <div class="cta-grid">
+      <div class="cta-left reveal">
+        <p class="section-tag">Prendre rendez-vous</p>
+        <h2>Une conversation de <em>30 min</em> pour clarifier votre chemin.</h2>
+        <p>Pas de pression. Pas de discours de vente. Juste un diagnostic honnête de votre situation et des formations qui peuvent vous correspondre.</p>
+        <div class="cta-alt">
+          <span>Vous préférez appeler ? <a href="tel:+352661500242">+352 661 500 242</a></span>
+          <span>Ou par email : <a href="mailto:info@iirhd.com">info@iirhd.com</a></span>
+        </div>
+      </div>
+
+      <form class="cta-form reveal" id="bookForm" action="https://formspree.io/f/REMPLACE_PAR_TON_ID" method="POST" novalidate>
+        <label for="email">Votre adresse e-mail</label>
+        <input type="email" id="email" name="email" required placeholder="vous@exemple.com" autocomplete="email" />
+        <input type="text" id="name" name="name" placeholder="Prénom (optionnel)" autocomplete="given-name" />
+        <input type="hidden" name="_subject" value="Nouvelle demande de session — Site IIRHD" />
+        <button type="submit" class="btn btn-gold" id="submitBtn"><span>Réserver ma session →</span></button>
+        <div class="feedback" id="formFeedback" aria-live="polite"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FOOTER ═══ -->
+<footer class="footer">
+  <div class="shell">
+    <div class="footer-grid">
+      <div>
+        <span class="brand">IIR<span style="color: var(--gold);">H</span>D</span>
+        <p class="footer-tag">Investing in People.</p>
+        <p class="footer-about">International Institute for Research & Human Development. Institut International de Recherche & Développement Humain, Luxembourg.</p>
+      </div>
+
+      <div>
+        <h4>Contact</h4>
+        <div class="footer-contact">
+          <address><strong style="color: var(--gold); font-weight: 400;">Office</strong><br>2 Rue Jean Engling<br>L-1466 Luxembourg</address>
+          <address><strong style="color: var(--gold); font-weight: 400;">Siège Social</strong><br>32 Rue Principale<br>L-8814 Bigonville, Luxembourg</address>
+          <a href="tel:+352661500242">+352 661 500 242</a>
+          <a href="mailto:info@iirhd.com">info@iirhd.com</a>
+        </div>
+      </div>
+
+      <div>
+        <h4>Navigation</h4>
+        <ul class="footer-links">
+          <li><a href="#master">Masters</a></li>
+          <li><a href="#formations">Formations</a></li>
+          <li><a href="#seminaires">Séminaires</a></li>
+          <li><a href="#humanlab">HumanLab</a></li>
+          <li><a href="#equipe">Notre équipe</a></li>
+          <li><a href="https://www.iirhd.com/prochaines-formations/" target="_blank" rel="noopener">Prochaines formations</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Légal & Politiques</h4>
+        <ul class="footer-links">
+          <li><a href="https://www.iirhd.com/quality-policy/" target="_blank" rel="noopener">Quality Policy</a></li>
+          <li><a href="https://www.iirhd.com/non-discrimination-policy/" target="_blank" rel="noopener">Non-Discrimination Policy</a></li>
+          <li><a href="https://www.iirhd.com/partial-completion-policy/" target="_blank" rel="noopener">Partial Completion Policy</a></li>
+          <li><a href="https://www.iirhd.com/grievance-policy/" target="_blank" rel="noopener">Grievance Policy</a></li>
+          <li><a href="https://www.iirhd.com/illness-policy/" target="_blank" rel="noopener">Illness Policy</a></li>
+          <li><a href="https://www.iirhd.com/ethics-integrity-transparency/" target="_blank" rel="noopener">Ethics, Integrity & Transparency</a></li>
+          <li><a href="https://www.iirhd.com/teaching-philosophy/" target="_blank" rel="noopener">Teaching Philosophy</a></li>
+          <li><a href="https://www.iirhd.com/mission-vision/" target="_blank" rel="noopener">Mission & Vision</a></li>
+          <li><a href="https://www.iirhd.com/conditions-generales-dinscription/" target="_blank" rel="noopener">Conditions générales d'inscription</a></li>
+          <li><a href="https://www.iirhd.com/data-protection/" target="_blank" rel="noopener">Data Protection</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div>
+        <strong>Luxembourg VAT</strong> LU 22885839
+        <span class="sep">·</span>
+        <strong>Autorisation N°</strong> 122843
+        <span class="sep">·</span>
+        <strong>RC</strong> B142621
+        <span class="sep">·</span>
+        <strong>Share Capital</strong> 92 500 €
+      </div>
+      <div>© <span id="year"></span> IIRHD — All rights reserved</div>
+    </div>
+  </div>
+</footer>
+
+<script>
+/* ════════════════════════════════════════
+   JAVASCRIPT — IIRHD
+   ════════════════════════════════════════ */
+(function () {
+  'use strict';
+
+  // ─── 1. Custom cursor (desktop only) ───
+  const isFine = window.matchMedia('(pointer: fine)').matches;
+  if (isFine) {
+    const dot = document.querySelector('.cursor-dot');
+    const ring = document.querySelector('.cursor-ring');
+    let mx = -100, my = -100, rx = -100, ry = -100;
+    document.addEventListener('mousemove', (e) => { mx = e.clientX; my = e.clientY; });
+    function tick() {
+      dot.style.transform = `translate(${mx}px, ${my}px) translate(-50%,-50%)`;
+      rx += (mx - rx) * 0.18;
+      ry += (my - ry) * 0.18;
+      ring.style.transform = `translate(${rx}px, ${ry}px) translate(-50%,-50%)`;
+      requestAnimationFrame(tick);
+    }
+    tick();
+    document.querySelectorAll('a, button, input, label, [data-hover]').forEach(el => {
+      el.addEventListener('mouseenter', () => document.body.classList.add('cursor-hover'));
+      el.addEventListener('mouseleave', () => document.body.classList.remove('cursor-hover'));
+    });
+  }
+
+  // ─── 2. Nav hide/show on scroll ───
+  const nav = document.getElementById('nav');
+  let lastY = window.scrollY;
+  let ticking = false;
+  window.addEventListener('scroll', () => {
+    if (!ticking) {
+      requestAnimationFrame(() => {
+        const y = window.scrollY;
+        if (y > 120 && y > lastY) nav.classList.add('hide');
+        else nav.classList.remove('hide');
+        lastY = y;
+        ticking = false;
+      });
+      ticking = true;
+    }
+  });
+
+  // ─── 3. Hamburger / mobile menu ───
+  const ham = document.getElementById('hamburger');
+  const mob = document.getElementById('mobileMenu');
+  ham.addEventListener('click', () => {
+    ham.classList.toggle('open');
+    mob.classList.toggle('open');
+    document.body.style.overflow = mob.classList.contains('open') ? 'hidden' : '';
+  });
+  mob.querySelectorAll('a').forEach(a => {
+    a.addEventListener('click', () => {
+      ham.classList.remove('open');
+      mob.classList.remove('open');
+      document.body.style.overflow = '';
+    });
+  });
+
+  // ─── 4. Dropdown close on outside click (for accessibility) ───
+  const navGroup = document.querySelector('.nav-group');
+  document.addEventListener('click', (e) => {
+    if (navGroup && !navGroup.contains(e.target)) {
+      navGroup.classList.remove('open');
+    }
+  });
+
+  // ─── 5. Reveal on scroll ───
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        io.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+  document.querySelectorAll('.reveal, .reveal-stagger').forEach(el => io.observe(el));
+
+  // ─── 6. Animated counter (Proof) ───
+  const proof = document.getElementById('proof');
+  if (proof) {
+    const counterObs = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        proof.querySelectorAll('.proof-num').forEach(el => {
+          if (el.dataset.static) return;
+          const target = parseInt(el.dataset.count, 10);
+          const prefix = el.dataset.prefix || '';
+          const start = performance.now();
+          const dur = 1400;
+          function step(t) {
+            const p = Math.min(1, (t - start) / dur);
+            const eased = 1 - Math.pow(1 - p, 3);
+            const v = Math.round(target * eased);
+            el.textContent = prefix + v;
+            if (p < 1) requestAnimationFrame(step);
+          }
+          requestAnimationFrame(step);
+        });
+        counterObs.disconnect();
+      });
+    }, { threshold: 0.4 });
+    counterObs.observe(proof);
+  }
+
+  // ─── 7. Smooth scroll with offset for sticky nav ───
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', (e) => {
+      const id = a.getAttribute('href');
+      if (id.length <= 1) return;
+      const target = document.querySelector(id);
+      if (!target) return;
+      e.preventDefault();
+      const offset = 80;
+      const y = target.getBoundingClientRect().top + window.scrollY - offset;
+      window.scrollTo({ top: y, behavior: 'smooth' });
+    });
+  });
+
+  // ─── 8. Formspree async submit ───
+  const form = document.getElementById('bookForm');
+  const submitBtn = document.getElementById('submitBtn');
+  const feedback = document.getElementById('formFeedback');
+  const initialBtnText = submitBtn.querySelector('span').textContent;
+
+  form.addEventListener('submit', async (e) => {
+    e.preventDefault();
+    const email = form.querySelector('#email');
+    if (!email.checkValidity()) {
+      feedback.textContent = 'Veuillez entrer un e-mail valide.';
+      feedback.classList.add('error');
+      email.focus();
+      return;
+    }
+    feedback.textContent = '';
+    feedback.classList.remove('error');
+    submitBtn.disabled = true;
+    submitBtn.querySelector('span').textContent = 'Envoi…';
+    try {
+      const res = await fetch(form.action, {
+        method: 'POST',
+        headers: { 'Accept': 'application/json' },
+        body: new FormData(form)
+      });
+      if (res.ok) {
+        feedback.textContent = '✓ Demande envoyée — on vous contacte sous 24h.';
+        submitBtn.querySelector('span').textContent = '✓ Envoyée';
+        form.reset();
+      } else {
+        throw new Error('network');
+      }
+    } catch (err) {
+      feedback.textContent = 'Erreur — réessayez ou écrivez à info@iirhd.com';
+      feedback.classList.add('error');
+      submitBtn.disabled = false;
+      submitBtn.querySelector('span').textContent = initialBtnText;
+    }
+  });
+
+  // ─── 9. Footer year ───
+  const y = document.getElementById('year');
+  if (y) y.textContent = new Date().getFullYear();
+
+})();
+</script>
+</body>
+</html>
